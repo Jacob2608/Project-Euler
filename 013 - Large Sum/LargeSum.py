@@ -1,4 +1,4 @@
-f = open("numbers.txt")
+f = open("013 - Large Sum/numbers.txt")
 numbers = f.read().split("\n")
 f.close()
 

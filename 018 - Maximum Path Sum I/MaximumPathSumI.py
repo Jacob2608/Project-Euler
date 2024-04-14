@@ -10,7 +10,7 @@ def ToBinary(n):
     return output
 
 #reading file data and converting it into a 2d list
-f = open("triangle.txt")
+f = open("018 - Maximum Path Sum I/triangle.txt")
 fileData = f.read().split("\n") #fileData will be a list of strings
 f.close()
 
