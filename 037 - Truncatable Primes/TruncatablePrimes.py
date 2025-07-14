@@ -1,12 +1,11 @@
-import math
-
 truncatable = []
 
-def prime(n):
-    if n in (0, 1) or n < 0: return False
-
-    for i in range(2, math.ceil((n + 1)**0.5)):
-        if n % i == 0:
+def prime (num):
+    if num == 1:
+        return False
+    
+    for i in range (2, int(num ** 0.5) + 1):
+        if num % i == 0:
             return False
     return True
 
