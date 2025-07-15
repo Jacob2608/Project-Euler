@@ -48,8 +48,10 @@ def main_alg(num_digits):
             # Loop to assign all the middle digits
             for j in range(num_digits - 2):
                 current_num += (1, 3, 7, 9)[(i % 4**(num_digits - 2 - j) // 4**(num_digits - j - 3))] * 10**(num_digits - j - 2)
-                # I cannot be bothered to right an explanation for this
+                # I cannot be bothered to right a good explanation for this
                 # Good luck
+                # The term with the modulo deals with how many times the sequence for this digit occurs. As we progress through the digits, we do a modulo with a smaller number, so the sequence occurs more often
+                # The term with the integer division controls how many times a digit repeats before moving onto the next one. As we progress through the digits, we do integer division with a larger number because each digit occurs fewer times before progressing
         
             # Checking the two possibilities of the rightmost digit
             for y in (3, 7):
